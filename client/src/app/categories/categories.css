@@ -1,0 +1,929 @@
+/* ========================================
+   Categories Container
+======================================== */
+
+.categories-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ========================================
+   Hero Section
+======================================== */
+
+.categories-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 32px;
+
+  border-radius: 20px;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a 0%,
+    #1e3a8a 50%,
+    #2563eb 100%
+  );
+
+  color: #ffffff;
+
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.25);
+}
+
+.categories-hero-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.categories-hero-icon {
+  width: 70px;
+  height: 70px;
+
+  border-radius: 18px;
+
+  background: rgba(255,255,255,.12);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  backdrop-filter: blur(8px);
+}
+
+.categories-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.categories-subtitle {
+  font-size: 15px;
+  color: #dbeafe;
+  line-height: 1.6;
+}
+
+/* ========================================
+   Button Tambah
+======================================== */
+
+.categories-add-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 14px 22px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #ffffff;
+
+  color: #2563eb;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all .25s ease;
+}
+
+.categories-add-button:hover {
+  transform: translateY(-3px);
+
+  background: #eff6ff;
+
+  box-shadow: 0 10px 18px rgba(0,0,0,.15);
+}
+
+/* ========================================
+   Toolbar
+======================================== */
+
+.categories-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+}
+
+/* ========================================
+   Search
+======================================== */
+
+.categories-search {
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+
+  border-radius: 14px;
+
+  padding: 0 18px;
+
+  height: 52px;
+
+  box-shadow: 0 4px 14px rgba(15,23,42,.05);
+}
+
+.categories-search svg {
+  color: #64748b;
+}
+
+.categories-search input {
+  flex: 1;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  font-size: 15px;
+}
+
+.categories-search input::placeholder {
+  color: #94a3b8;
+}
+
+/* ========================================
+   Refresh Button
+======================================== */
+
+.categories-refresh {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  height: 52px;
+
+  padding: 0 22px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: #2563eb;
+
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .25s;
+}
+
+.categories-refresh:hover {
+  background: #1d4ed8;
+}
+
+/* ========================================
+   Info
+======================================== */
+
+.categories-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: #64748b;
+
+  font-size: 14px;
+}
+
+.categories-info strong {
+  color: #0f172a;
+}
+
+/* ========================================
+   Card
+======================================== */
+
+.categories-table-card {
+  background: #ffffff;
+
+  border-radius: 20px;
+
+  border: 1px solid #e2e8f0;
+
+  overflow: hidden;
+
+  box-shadow: 0 8px 20px rgba(15,23,42,.05);
+}
+
+/* ========================================
+   Table
+======================================== */
+
+.categories-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.categories-table thead {
+  background: linear-gradient(
+    90deg,
+    #eff6ff,
+    #dbeafe
+  );
+}
+
+.categories-table thead th {
+  padding: 18px 20px;
+
+  text-align: left;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  color: #1e3a8a;
+
+  border-bottom: 1px solid #dbeafe;
+}
+
+.categories-table tbody tr {
+  transition: all 0.25s ease;
+}
+
+.categories-table tbody tr:nth-child(even) {
+  background: #fafcff;
+}
+
+.categories-table tbody tr:hover {
+  background: #eff6ff;
+}
+
+.categories-table tbody td {
+  padding: 18px 20px;
+
+  font-size: 14px;
+
+  color: #334155;
+
+  border-bottom: 1px solid #f1f5f9;
+
+  vertical-align: middle;
+}
+
+/* ========================================
+   Category Name
+======================================== */
+
+.category-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-weight: 600;
+
+  color: #0f172a;
+}
+
+.category-name svg {
+  color: #2563eb;
+}
+
+/* ========================================
+   Badge
+======================================== */
+
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 6px 14px;
+
+  border-radius: 999px;
+
+  background: #dbeafe;
+
+  color: #1d4ed8;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ========================================
+   Table Actions
+======================================== */
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ========================================
+   Button Edit
+======================================== */
+
+.btn-edit {
+  min-width: 80px;
+
+  padding: 10px 16px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #2563eb;
+
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all .25s ease;
+}
+
+.btn-edit:hover {
+  background: #1d4ed8;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 18px rgba(37,99,235,.25);
+}
+
+/* ========================================
+   Button Delete
+======================================== */
+
+.btn-delete {
+  min-width: 80px;
+
+  padding: 10px 16px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #ef4444;
+
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all .25s ease;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 8px 18px rgba(239,68,68,.25);
+}
+
+/* ========================================
+   Loading
+======================================== */
+
+.table-loading {
+  padding: 40px !important;
+
+  text-align: center;
+
+  color: #2563eb;
+
+  font-weight: 600;
+
+  font-size: 15px;
+}
+
+/* ========================================
+   Empty
+======================================== */
+
+.table-empty {
+  padding: 40px !important;
+
+  text-align: center;
+
+  color: #94a3b8;
+
+  font-size: 15px;
+}
+
+/* ========================================
+   Error
+======================================== */
+
+.table-error {
+  padding: 40px !important;
+
+  text-align: center;
+
+  color: #dc2626;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ========================================
+   Pagination
+======================================== */
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: 10px;
+}
+
+.pagination-number {
+  display: flex;
+  gap: 10px;
+}
+
+.pagination-number button {
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid #dbeafe;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  color: #334155;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all .25s ease;
+}
+
+.pagination-number button:hover {
+  background: #eff6ff;
+}
+
+.page-active {
+  background: #2563eb !important;
+
+  color: #ffffff !important;
+
+  border-color: #2563eb !important;
+}
+
+.pagination-button {
+  padding: 11px 18px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #2563eb;
+
+  color: #ffffff;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all .25s ease;
+}
+
+.pagination-button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.pagination-button:disabled {
+  background: #cbd5e1;
+
+  cursor: not-allowed;
+}
+
+/* ========================================
+   Modal Overlay
+======================================== */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(15, 23, 42, 0.45);
+
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  z-index: 9999;
+
+  animation: overlayFade .25s ease;
+}
+
+/* ========================================
+   Modal Container
+======================================== */
+
+.modal-container {
+  width: 100%;
+  max-width: 540px;
+
+  background: #ffffff;
+
+  border-radius: 22px;
+
+  border: 1px solid #e2e8f0;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 30px 60px rgba(15, 23, 42, .25);
+
+  animation: modalShow .30s ease;
+}
+
+/* ========================================
+   Modal Header
+======================================== */
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 22px 28px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+
+  color: #ffffff;
+}
+
+.modal-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+
+  color: #ffffff;
+}
+
+.modal-close {
+  width: 42px;
+  height: 42px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,.18);
+
+  color: #ffffff;
+
+  font-size: 24px;
+
+  cursor: pointer;
+
+  transition: .25s;
+}
+
+.modal-close:hover {
+  background: rgba(255,255,255,.3);
+
+  transform: rotate(90deg);
+}
+
+/* ========================================
+   Modal Body
+======================================== */
+
+.modal-body {
+  padding: 28px;
+}
+
+/* ========================================
+   Form Group
+======================================== */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+
+  margin-bottom: 22px;
+}
+
+.form-group:last-child {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  font-size: 15px;
+  font-weight: 600;
+
+  color: #334155;
+}
+
+/* ========================================
+   Input
+======================================== */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+  width: 100%;
+
+  padding: 14px 16px;
+
+  border: 1px solid #dbe2ea;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  color: #0f172a;
+
+  font-size: 15px;
+
+  transition: .25s;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+  outline: none;
+
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 4px rgba(37,99,235,.12);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #94a3b8;
+}
+
+/* ========================================
+   Modal Footer
+======================================== */
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 14px;
+
+  padding: 22px 28px;
+
+  background: #f8fafc;
+
+  border-top: 1px solid #e2e8f0;
+}
+
+/* ========================================
+   Cancel Button
+======================================== */
+
+.btn-cancel {
+  padding: 12px 22px;
+
+  border: 1px solid #cbd5e1;
+
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  color: #475569;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .25s;
+}
+
+.btn-cancel:hover {
+  background: #f1f5f9;
+
+  border-color: #94a3b8;
+}
+
+/* ========================================
+   Save Button
+======================================== */
+
+.btn-save {
+  padding: 12px 24px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: .25s;
+
+  box-shadow:
+    0 10px 18px rgba(37,99,235,.25);
+}
+
+.btn-save:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 14px 24px rgba(37,99,235,.35);
+}
+
+.btn-save:active {
+  transform: scale(.98);
+}
+
+/* ========================================
+   Input Error (Siap Digunakan)
+======================================== */
+
+.input-error {
+  border-color: #ef4444 !important;
+}
+
+.error-text {
+  margin-top: 4px;
+
+  font-size: 13px;
+
+  color: #ef4444;
+}
+
+/* ========================================
+   Divider (Opsional)
+======================================== */
+
+.form-divider {
+  margin: 24px 0;
+
+  border-top: 1px solid #e2e8f0;
+}
+
+/* ========================================
+   Animation
+======================================== */
+
+@keyframes modalShow {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateY(-30px)
+      scale(.95);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+
+  }
+
+}
+
+@keyframes overlayFade {
+
+  from {
+
+    opacity: 0;
+
+  }
+
+  to {
+
+    opacity: 1;
+
+  }
+
+}
+
+/* ========================================
+   Responsive
+======================================== */
+
+@media (max-width: 992px) {
+
+  .categories-hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .categories-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .categories-refresh {
+    justify-content: center;
+  }
+
+  .pagination {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .modal-container {
+    max-width: 100%;
+  }
+
+  .modal-header,
+  .modal-body,
+  .modal-footer {
+    padding: 20px;
+  }
+
+  .modal-footer {
+    flex-direction: column;
+  }
+
+  .btn-save,
+  .btn-cancel {
+    width: 100%;
+  }
+
+  .categories-title {
+    font-size: 26px;
+  }
+
+}
+
+@media (max-width: 576px) {
+
+  .categories-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .categories-hero {
+    padding: 24px;
+  }
+
+  .categories-hero-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .categories-title {
+    font-size: 22px;
+  }
+
+  .categories-subtitle {
+    font-size: 14px;
+  }
+
+}

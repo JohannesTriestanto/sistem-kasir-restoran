@@ -1,0 +1,1648 @@
+/* ========================================
+   Transactions Container
+======================================== */
+
+.transactions-container{
+  display:flex;
+  flex-direction:column;
+  gap:24px;
+}
+
+/* ========================================
+   Hero
+======================================== */
+
+.transactions-hero{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:32px;
+
+  border-radius:20px;
+
+  background:linear-gradient(
+    135deg,
+    #0f172a 0%,
+    #1e3a8a 50%,
+    #2563eb 100%
+  );
+
+  color:#ffffff;
+
+  box-shadow:
+    0 12px 28px rgba(37,99,235,.25);
+
+}
+
+.transactions-hero-left{
+
+  display:flex;
+  align-items:center;
+  gap:18px;
+
+}
+
+.transactions-hero-icon{
+
+  width:70px;
+  height:70px;
+
+  border-radius:18px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:rgba(255,255,255,.12);
+
+  backdrop-filter:blur(8px);
+
+}
+
+.transactions-title{
+
+  font-size:32px;
+  font-weight:700;
+
+  color:#ffffff;
+
+  margin-bottom:8px;
+
+}
+
+.transactions-subtitle{
+
+  font-size:15px;
+
+  color:#dbeafe;
+
+  line-height:1.7;
+
+}
+
+/* ========================================
+   Toolbar
+======================================== */
+
+.transactions-toolbar{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  gap:18px;
+
+}
+
+/* ========================================
+   Search
+======================================== */
+
+.transactions-search{
+
+  flex:1;
+
+  display:flex;
+  align-items:center;
+  gap:12px;
+
+  height:54px;
+
+  padding:0 18px;
+
+  border-radius:14px;
+
+  background:#ffffff;
+
+  border:1px solid #e2e8f0;
+
+  box-shadow:
+    0 4px 14px rgba(15,23,42,.05);
+
+}
+
+.transactions-search svg{
+
+  color:#64748b;
+
+}
+
+.transactions-search input{
+
+  flex:1;
+
+  border:none;
+
+  outline:none;
+
+  background:transparent;
+
+  font-size:15px;
+
+  color:#0f172a;
+
+}
+
+.transactions-search input::placeholder{
+
+  color:#94a3b8;
+
+}
+
+/* ========================================
+   Refresh
+======================================== */
+
+.transactions-refresh{
+
+  display:flex;
+  align-items:center;
+  gap:10px;
+
+  height:54px;
+
+  padding:0 22px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:#2563eb;
+
+  color:#ffffff;
+
+  font-size:15px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.25s;
+
+}
+
+.transactions-refresh:hover{
+
+  background:#1d4ed8;
+
+}
+
+/* ========================================
+   Info
+======================================== */
+
+.transactions-info{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  color:#64748b;
+
+  font-size:14px;
+
+}
+
+.transactions-info strong{
+
+  color:#0f172a;
+
+}
+
+/* ========================================
+   Main Layout
+======================================== */
+
+.transactions-content{
+
+  display:grid;
+
+  grid-template-columns:
+    2fr
+    1fr;
+
+  gap:24px;
+
+  align-items:start;
+
+}
+
+/* ========================================
+   Left Panel
+======================================== */
+
+.transactions-menu-panel{
+
+  background:#ffffff;
+
+  border-radius:20px;
+
+  border:1px solid #e2e8f0;
+
+  box-shadow:
+    0 8px 20px rgba(15,23,42,.05);
+
+  overflow:hidden;
+
+}
+
+/* ========================================
+   Right Panel
+======================================== */
+
+.transactions-cart-panel{
+
+  background:#ffffff;
+
+  border-radius:20px;
+
+  border:1px solid #e2e8f0;
+
+  box-shadow:
+    0 8px 20px rgba(15,23,42,.05);
+
+  padding:24px;
+
+  position:sticky;
+
+  top:24px;
+
+}
+
+/* ========================================
+   Panel Header
+======================================== */
+
+.panel-header{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:20px 24px;
+
+  border-bottom:1px solid #eef2f7;
+
+}
+
+.panel-header h2{
+
+  font-size:20px;
+
+  font-weight:700;
+
+  color:#0f172a;
+
+}
+
+.panel-header span{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  background:#dbeafe;
+
+  color:#2563eb;
+
+  font-size:13px;
+
+  font-weight:600;
+
+}
+
+/* ========================================
+   Menu List
+======================================== */
+
+.transactions-menu-list{
+
+  padding:24px;
+
+  display:grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fill,
+      minmax(260px,1fr)
+    );
+
+  gap:20px;
+
+}
+
+/* ========================================
+   Menu Card
+======================================== */
+
+.transaction-menu-card{
+
+  display:flex;
+
+  flex-direction:column;
+
+  background:#ffffff;
+
+  border:1px solid #e2e8f0;
+
+  border-radius:18px;
+
+  overflow:hidden;
+
+  transition:all .25s ease;
+
+  box-shadow:
+    0 4px 14px rgba(15,23,42,.05);
+
+}
+
+.transaction-menu-card:hover{
+
+  transform:translateY(-6px);
+
+  border-color:#bfdbfe;
+
+  box-shadow:
+    0 18px 30px rgba(37,99,235,.16);
+
+}
+
+/* ========================================
+   Image
+======================================== */
+
+.transaction-menu-image{
+
+  width:100%;
+
+  height:190px;
+
+  overflow:hidden;
+
+  background:#f8fafc;
+
+}
+
+.transaction-menu-image img{
+
+  width:100%;
+
+  height:100%;
+
+  object-fit:cover;
+
+  transition:.35s;
+
+}
+
+.transaction-menu-card:hover
+.transaction-menu-image img{
+
+  transform:scale(1.06);
+
+}
+
+/* ========================================
+   No Image
+======================================== */
+
+.transaction-no-image{
+
+  width:100%;
+
+  height:100%;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  background:linear-gradient(
+    135deg,
+    #eff6ff,
+    #dbeafe
+  );
+
+  color:#2563eb;
+
+}
+
+/* ========================================
+   Body
+======================================== */
+
+.transaction-menu-body{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:10px;
+
+  padding:18px;
+
+}
+
+/* ========================================
+   Category Badge
+======================================== */
+
+.transaction-category{
+
+  display:inline-flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  width:max-content;
+
+  padding:6px 14px;
+
+  border-radius:999px;
+
+  background:#dbeafe;
+
+  color:#1d4ed8;
+
+  font-size:12px;
+
+  font-weight:700;
+
+  text-transform:uppercase;
+
+  letter-spacing:.4px;
+
+}
+
+/* ========================================
+   Title
+======================================== */
+
+.transaction-menu-body h3{
+
+  font-size:20px;
+
+  font-weight:700;
+
+  color:#0f172a;
+
+  line-height:1.3;
+
+}
+
+/* ========================================
+   Description
+======================================== */
+
+.transaction-menu-body p{
+
+  color:#64748b;
+
+  font-size:14px;
+
+  line-height:1.7;
+
+  min-height:48px;
+
+}
+
+/* ========================================
+   Footer
+======================================== */
+
+.transaction-menu-footer{
+
+  margin-top:auto;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:18px;
+
+  border-top:1px solid #eef2f7;
+
+}
+
+/* ========================================
+   Price
+======================================== */
+
+.transaction-price{
+
+  font-size:21px;
+
+  font-weight:700;
+
+  color:#2563eb;
+
+  margin-bottom:6px;
+
+}
+
+/* ========================================
+   Stock
+======================================== */
+
+.transaction-stock{
+
+  font-size:13px;
+
+  color:#64748b;
+
+  font-weight:500;
+
+}
+
+/* ========================================
+   Add Button
+======================================== */
+
+.transaction-add-button{
+
+  width:52px;
+
+  height:52px;
+
+  border:none;
+
+  border-radius:14px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  background:#2563eb;
+
+  color:#ffffff;
+
+  cursor:pointer;
+
+  transition:.25s;
+
+  box-shadow:
+    0 8px 18px rgba(37,99,235,.25);
+
+}
+
+.transaction-add-button:hover:not(:disabled){
+
+  transform:translateY(-2px);
+
+  background:#1d4ed8;
+
+}
+
+.transaction-add-button:active{
+
+  transform:scale(.96);
+
+}
+
+.transaction-add-button:disabled{
+
+  background:#cbd5e1;
+
+  box-shadow:none;
+
+  cursor:not-allowed;
+
+}
+
+/* ========================================
+   Loading
+======================================== */
+
+.transactions-loading{
+
+  padding:70px 20px;
+
+  text-align:center;
+
+  color:#2563eb;
+
+  font-size:15px;
+
+  font-weight:600;
+
+}
+
+/* ========================================
+   Empty
+======================================== */
+
+.transactions-empty{
+
+  padding:70px 20px;
+
+  text-align:center;
+
+  color:#94a3b8;
+
+  font-size:15px;
+
+  font-weight:500;
+
+}
+
+/* ========================================
+   Error
+======================================== */
+
+.transactions-error{
+
+  padding:70px 20px;
+
+  text-align:center;
+
+  color:#ef4444;
+
+  font-size:15px;
+
+  font-weight:600;
+
+}
+
+/* ========================================
+   Cart Empty
+======================================== */
+
+.cart-empty{
+
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:16px;
+
+  padding:60px 20px;
+
+  color:#94a3b8;
+
+  text-align:center;
+
+}
+
+.cart-empty svg{
+
+  color:#cbd5e1;
+
+}
+
+.cart-empty p{
+
+  font-size:15px;
+
+  line-height:1.6;
+
+}
+
+/* ========================================
+   Cart List
+======================================== */
+
+.cart-list{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:16px;
+
+  margin-top:24px;
+
+  margin-bottom:24px;
+
+}
+
+/* ========================================
+   Cart Item
+======================================== */
+
+.cart-item{
+
+  padding:18px;
+
+  border:1px solid #e2e8f0;
+
+  border-radius:16px;
+
+  background:#ffffff;
+
+  transition:all .25s ease;
+
+}
+
+.cart-item:hover{
+
+  border-color:#bfdbfe;
+
+  box-shadow:
+    0 10px 22px rgba(37,99,235,.10);
+
+}
+
+/* ========================================
+   Item Info
+======================================== */
+
+.cart-item-info{
+
+  margin-bottom:16px;
+
+}
+
+.cart-item-info h4{
+
+  font-size:17px;
+
+  font-weight:700;
+
+  color:#0f172a;
+
+  margin-bottom:6px;
+
+}
+
+.cart-item-info span{
+
+  color:#64748b;
+
+  font-size:14px;
+
+}
+
+/* ========================================
+   Item Action
+======================================== */
+
+.cart-item-action{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  margin-bottom:16px;
+
+}
+
+/* ========================================
+   Qty Button
+======================================== */
+
+.qty-button{
+
+  width:36px;
+
+  height:36px;
+
+  border:none;
+
+  border-radius:10px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  background:#2563eb;
+
+  color:#ffffff;
+
+  cursor:pointer;
+
+  transition:.25s;
+
+}
+
+.qty-button:hover{
+
+  background:#1d4ed8;
+
+  transform:translateY(-2px);
+
+}
+
+/* ========================================
+   Qty Text
+======================================== */
+
+.qty-text{
+
+  min-width:34px;
+
+  text-align:center;
+
+  font-size:16px;
+
+  font-weight:700;
+
+  color:#0f172a;
+
+}
+
+/* ========================================
+   Delete Button
+======================================== */
+
+.delete-cart-button{
+
+  margin-left:auto;
+
+  width:40px;
+
+  height:40px;
+
+  border:none;
+
+  border-radius:10px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  background:#ef4444;
+
+  color:#ffffff;
+
+  cursor:pointer;
+
+  transition:.25s;
+
+}
+
+.delete-cart-button:hover{
+
+  background:#dc2626;
+
+  transform:translateY(-2px);
+
+}
+
+/* ========================================
+   Cart Subtotal
+======================================== */
+
+.cart-subtotal{
+
+  display:flex;
+
+  justify-content:flex-end;
+
+  font-size:16px;
+
+  font-weight:700;
+
+  color:#2563eb;
+
+}
+
+/* ========================================
+   Cart Summary
+======================================== */
+
+.cart-summary{
+
+  margin-top:28px;
+
+  padding:20px;
+
+  border-radius:16px;
+
+  background:#f8fbff;
+
+  border:1px solid #dbeafe;
+
+}
+
+/* ========================================
+   Summary Row
+======================================== */
+
+.summary-row{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:10px 0;
+
+  font-size:15px;
+
+}
+
+.summary-row:not(:last-child){
+
+  border-bottom:1px dashed #cbd5e1;
+
+}
+
+.summary-row span{
+
+  color:#64748b;
+
+}
+
+.summary-row strong{
+
+  color:#0f172a;
+
+  font-size:16px;
+
+}
+
+/* ========================================
+   Payment Section
+======================================== */
+
+.payment-section{
+
+  margin-top:24px;
+
+  padding:22px;
+
+  border-radius:18px;
+
+  background:#ffffff;
+
+  border:1px solid #e2e8f0;
+
+}
+
+/* ========================================
+   Payment Title
+======================================== */
+
+.payment-title{
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  margin-bottom:20px;
+
+  color:#2563eb;
+
+  font-size:17px;
+
+  font-weight:700;
+
+}
+
+.payment-title svg{
+
+  color:#2563eb;
+
+}
+
+/* ========================================
+   Payment Group
+======================================== */
+
+.payment-group{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:8px;
+
+  margin-bottom:18px;
+
+}
+
+.payment-group:last-child{
+
+  margin-bottom:0;
+
+}
+
+.payment-group label{
+
+  color:#334155;
+
+  font-size:14px;
+
+  font-weight:600;
+
+}
+
+.payment-group input{
+
+  width:100%;
+
+  height:48px;
+
+  padding:0 16px;
+
+  border:1px solid #dbe2ea;
+
+  border-radius:12px;
+
+  outline:none;
+
+  font-size:15px;
+
+  color:#0f172a;
+
+  transition:.25s;
+
+}
+
+.payment-group input:focus{
+
+  border-color:#2563eb;
+
+  box-shadow:
+    0 0 0 4px rgba(37,99,235,.12);
+
+}
+
+/* ========================================
+   Readonly
+======================================== */
+
+.payment-readonly{
+
+  background:#f8fafc;
+
+  color:#2563eb !important;
+
+  font-weight:700;
+
+}
+
+/* ========================================
+   Checkout Button
+======================================== */
+
+.checkout-button{
+
+  width:100%;
+
+  margin-top:24px;
+
+  height:56px;
+
+  border:none;
+
+  border-radius:14px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  gap:10px;
+
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+
+  color:#ffffff;
+
+  font-size:16px;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:all .25s ease;
+
+  box-shadow:
+    0 10px 22px rgba(37,99,235,.25);
+
+}
+
+.checkout-button:hover:not(:disabled){
+
+  transform:translateY(-3px);
+
+  box-shadow:
+    0 16px 30px rgba(37,99,235,.35);
+
+}
+
+.checkout-button:active{
+
+  transform:scale(.98);
+
+}
+
+.checkout-button:disabled{
+
+  background:#cbd5e1;
+
+  box-shadow:none;
+
+  cursor:not-allowed;
+
+}
+
+/* ========================================
+   Receipt Overlay
+======================================== */
+
+.receipt-overlay{
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background: rgba(15,23,42,.45);
+
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  z-index: 9999;
+
+  animation: overlayFade .25s ease;
+}
+
+/* ========================================
+   Receipt Modal
+======================================== */
+
+.receipt-modal{
+
+  width:100%;
+  max-width:700px;
+
+  background:#ffffff;
+
+  border-radius:22px;
+
+  overflow:hidden;
+
+  border:1px solid #e2e8f0;
+
+  box-shadow:
+    0 30px 60px rgba(15,23,42,.25);
+
+  animation: modalShow .30s ease;
+
+}
+
+/* ========================================
+   Header
+======================================== */
+
+.receipt-header{
+
+  padding:28px;
+
+  text-align:center;
+
+  background:linear-gradient(
+      135deg,
+      #2563eb,
+      #1d4ed8
+  );
+
+  color:#ffffff;
+
+}
+
+.receipt-header h2{
+
+  font-size:28px;
+  font-weight:700;
+
+  margin-bottom:8px;
+
+}
+
+.receipt-header p{
+
+  color:#dbeafe;
+  font-size:15px;
+
+}
+
+/* ========================================
+   Info
+======================================== */
+
+.receipt-info{
+
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+
+  padding:24px 28px;
+
+  border-bottom:1px solid #e2e8f0;
+
+  font-size:14px;
+  color:#475569;
+
+}
+
+.receipt-info strong{
+
+  color:#0f172a;
+
+}
+
+/* ========================================
+   Receipt Table
+======================================== */
+
+.receipt-table{
+
+  width:100%;
+
+  border-collapse:collapse;
+
+}
+
+.receipt-table thead{
+
+  background:#eff6ff;
+
+}
+
+.receipt-table th{
+
+  padding:16px;
+
+  text-align:left;
+
+  color:#1d4ed8;
+
+  font-size:14px;
+
+  font-weight:700;
+
+}
+
+.receipt-table td{
+
+  padding:16px;
+
+  border-bottom:1px solid #f1f5f9;
+
+  color:#334155;
+
+  font-size:14px;
+
+}
+
+.receipt-table tbody tr:nth-child(even){
+
+  background:#fafcff;
+
+}
+
+.receipt-table tbody tr:hover{
+
+  background:#eff6ff;
+
+}
+
+/* ========================================
+   Summary
+======================================== */
+
+.receipt-summary{
+
+  padding:26px 28px;
+
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+
+}
+
+.receipt-row{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  font-size:15px;
+
+  color:#475569;
+
+}
+
+.receipt-row strong{
+
+  color:#0f172a;
+
+}
+
+/* ========================================
+   Change
+======================================== */
+
+.receipt-change{
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  margin-top:8px;
+  padding-top:18px;
+
+  border-top:2px dashed #cbd5e1;
+
+  font-size:18px;
+  font-weight:700;
+
+  color:#16a34a;
+
+}
+
+/* ========================================
+   Footer
+======================================== */
+
+.receipt-footer{
+
+  display:flex;
+  justify-content:flex-end;
+
+  padding:24px 28px;
+
+  background:#f8fafc;
+
+  border-top:1px solid #e2e8f0;
+
+}
+
+/* ========================================
+   Close Button
+======================================== */
+
+.receipt-close-button{
+
+  padding:14px 30px;
+
+  border:none;
+
+  border-radius:12px;
+
+  background:linear-gradient(
+      135deg,
+      #2563eb,
+      #1d4ed8
+  );
+
+  color:#ffffff;
+
+  font-size:15px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.25s;
+
+  box-shadow:
+      0 10px 18px rgba(37,99,235,.25);
+
+}
+
+.receipt-close-button:hover{
+
+  transform:translateY(-2px);
+
+  box-shadow:
+      0 14px 24px rgba(37,99,235,.35);
+
+}
+
+.receipt-close-button:active{
+
+  transform:scale(.98);
+
+}
+
+/* ========================================
+   Animation
+======================================== */
+
+@keyframes modalShow{
+
+  from{
+
+      opacity:0;
+
+      transform:
+          translateY(-30px)
+          scale(.95);
+
+  }
+
+  to{
+
+      opacity:1;
+
+      transform:
+          translateY(0)
+          scale(1);
+
+  }
+
+}
+
+@keyframes overlayFade{
+
+  from{
+
+      opacity:0;
+
+  }
+
+  to{
+
+      opacity:1;
+
+  }
+
+}
+
+/* ========================================
+   Responsive
+======================================== */
+
+@media (max-width:992px){
+
+  .transactions-layout{
+
+      grid-template-columns:1fr;
+
+  }
+
+  .transactions-toolbar{
+
+      flex-direction:column;
+      align-items:stretch;
+
+  }
+
+  .transactions-refresh{
+
+      justify-content:center;
+
+  }
+
+  .receipt-info{
+
+      flex-direction:column;
+
+      gap:10px;
+
+  }
+
+}
+
+@media (max-width:768px){
+
+  .transactions-hero{
+
+      flex-direction:column;
+      align-items:flex-start;
+
+      gap:20px;
+
+      padding:24px;
+
+  }
+
+  .transactions-hero-left{
+
+      width:100%;
+
+  }
+
+  .transactions-title{
+
+      font-size:26px;
+
+  }
+
+  .transactions-menu-grid{
+
+      grid-template-columns:1fr;
+
+  }
+
+  .receipt-modal{
+
+      max-width:100%;
+
+  }
+
+  .receipt-header,
+  .receipt-summary,
+  .receipt-footer{
+
+      padding:20px;
+
+  }
+
+  .receipt-close-button{
+
+      width:100%;
+
+  }
+
+}
+
+@media (max-width:576px){
+
+  .transactions-title{
+
+      font-size:22px;
+
+  }
+
+  .transactions-subtitle{
+
+      font-size:14px;
+
+  }
+
+  .transactions-hero-icon{
+
+      width:60px;
+      height:60px;
+
+  }
+
+  .receipt-table{
+
+      display:block;
+
+      overflow-x:auto;
+
+      white-space:nowrap;
+
+  }
+
+  .cart-item{
+
+      flex-direction:column;
+      align-items:flex-start;
+
+      gap:16px;
+
+  }
+
+  .cart-item-action{
+
+      width:100%;
+
+      justify-content:space-between;
+
+  }
+
+  .checkout-button{
+
+      width:100%;
+
+      justify-content:center;
+
+  }
+
+}

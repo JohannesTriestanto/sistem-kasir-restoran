@@ -1,0 +1,116 @@
+/* ========================================
+   Header
+======================================== */
+
+.app-header {
+  height: 80px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 30px;
+
+  background: rgba(255, 255, 255, 0.85);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+/* ========================================
+   Left
+======================================== */
+
+.app-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.app-header-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.app-header-date {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* ========================================
+   User
+======================================== */
+
+.app-header-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  background: white;
+
+  padding: 8px 14px;
+
+  border-radius: 14px;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.app-header-avatar {
+  width: 42px;
+  height: 42px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+
+  color: white;
+
+  font-weight: 700;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-header-user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header-user-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.app-header-user-role {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* ========================================
+   Responsive
+======================================== */
+
+@media (max-width: 768px) {
+  .app-header {
+    padding: 0 16px;
+  }
+
+  .app-header-title {
+    font-size: 22px;
+  }
+
+  .app-header-user-role {
+    display: none;
+  }
+}

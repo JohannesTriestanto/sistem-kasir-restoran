@@ -209,7 +209,7 @@ Kasir dapat menghapus data transaksi yang sudah tidak diperlukan. Sistem akan me
 
 | Field | Tipe |
 |-------|------|
-| id | SERIAL |
+| id | INTEGER |
 | nama_kategori | VARCHAR |
 | created_at | TIMESTAMP |
 
@@ -219,12 +219,12 @@ Kasir dapat menghapus data transaksi yang sudah tidak diperlukan. Sistem akan me
 
 | Field | Tipe |
 |-------|------|
-| id | SERIAL |
+| id | INTEGER |
 | category_id | INTEGER |
 | nama_menu | VARCHAR |
-| harga | INTEGER |
+| harga | NUMERIC |
 | stok | INTEGER |
-| gambar | TEXT |
+| gambar | VARCHAR |
 | deskripsi | TEXT |
 | created_at | TIMESTAMP |
 
@@ -234,11 +234,11 @@ Kasir dapat menghapus data transaksi yang sudah tidak diperlukan. Sistem akan me
 
 | Field | Tipe |
 |-------|------|
-| id | SERIAL |
+| id | INTEGER |
 | tanggal | TIMESTAMP |
-| total | INTEGER |
-| bayar | INTEGER |
-| kembalian | INTEGER |
+| total | NUMERIC |
+| bayar | NUMERIC |
+| kembalian | NUMERIC |
 
 ---
 
@@ -246,16 +246,16 @@ Kasir dapat menghapus data transaksi yang sudah tidak diperlukan. Sistem akan me
 
 | Field | Tipe |
 |-------|------|
-| id | SERIAL |
+| id | INTEGER |
 | transaction_id | INTEGER |
 | menu_id | INTEGER |
 | qty | INTEGER |
-| harga | INTEGER |
-| subtotal | INTEGER |
+| harga | NUMERIC |
+| subtotal | NUMERIC |
 
 ---
 
-# 🔗 Relasi Database
+# Relasi Database
 
 ```
 categories
@@ -311,6 +311,8 @@ transactions
 
 ## 1. Clone Repository
 
+Clone repository dari GitHub.
+
 ```bash
 git clone https://github.com/JohannesTriestanto/sistem-kasir-restoran.git
 ```
@@ -323,21 +325,55 @@ cd sistem-kasir-restoran
 
 ---
 
-## 2. Menjalankan Backend
+## 2. Membuat Database PostgreSQL
 
-Masuk ke folder server.
+Buka PostgreSQL menggunakan **pgAdmin** atau aplikasi database lainnya.
+
+Buat database baru dengan nama:
+
+```
+restaurant_pos
+```
+
+---
+
+## 3. Import Database
+
+Import file database yang telah disediakan pada folder:
+
+```
+database/restaurant_pos.sql
+```
+
+Melalui pgAdmin:
+
+1. Pilih database **restaurant_pos**.
+2. Klik kanan **Query Tool**.
+3. Buka file:
+
+```
+database/restaurant_pos.sql
+```
+
+4. Jalankan (Execute) script SQL untuk membuat seluruh tabel dan data awal.
+
+---
+
+## 4. Menjalankan Backend
+
+Masuk ke folder **server**.
 
 ```bash
 cd server
 ```
 
-Install dependencies.
+Install seluruh dependency.
 
 ```bash
 npm install
 ```
 
-Buat file `.env` sesuai konfigurasi database PostgreSQL.
+Buat file **.env** sesuai konfigurasi PostgreSQL.
 
 Contoh:
 
@@ -356,7 +392,7 @@ Jalankan backend.
 npm start
 ```
 
-Backend berjalan pada:
+Backend akan berjalan pada:
 
 ```
 http://localhost:5000
@@ -364,17 +400,17 @@ http://localhost:5000
 
 ---
 
-## 3. Menjalankan Frontend
+## 5. Menjalankan Frontend
 
 Buka terminal baru.
 
-Masuk ke folder client.
+Masuk ke folder **client**.
 
 ```bash
 cd client
 ```
 
-Install dependencies.
+Install seluruh dependency.
 
 ```bash
 npm install
@@ -386,11 +422,23 @@ Jalankan aplikasi.
 npm run dev
 ```
 
-Frontend berjalan pada:
+Frontend akan berjalan pada:
 
 ```
 http://localhost:3000
 ```
+
+---
+
+## 6. Mengakses Aplikasi
+
+Buka browser, kemudian akses:
+
+```
+http://localhost:3000
+```
+
+Aplikasi Restaurant POS siap digunakan.
 
 ---
 

@@ -53,63 +53,157 @@ Dashboard menampilkan ringkasan informasi seperti jumlah menu, kategori, transak
 
 ## Categories
 
-![Categories](screenshots/categories.png)
+Halaman **Categories** digunakan untuk mengelola kategori menu restoran. Kasir dapat menambahkan, mengubah, dan menghapus kategori menu yang akan digunakan pada data menu.
 
-Halaman untuk mengelola kategori menu restoran.
+### 1. Halaman Categories
 
-Fitur:
-- Tambah kategori
-- Edit kategori
-- Hapus kategori
+![Categories](screenshots/categories1.png)
+
+Menampilkan daftar seluruh kategori menu yang telah tersimpan di dalam database.
+
+---
+
+### 2. Menambah Kategori
+
+![Tambah Categories](screenshots/categories2.png)
+
+Kasir dapat menambahkan kategori baru dengan mengisi nama kategori, kemudian menyimpannya ke dalam database.
+
+---
+
+### 3. Mengubah Kategori
+
+![Edit Categories](screenshots/categories3.png)
+
+Kasir dapat mengubah nama kategori yang sudah ada apabila diperlukan.
+
+---
+
+### 4. Menghapus Kategori
+
+![Delete Categories](screenshots/categories4.png)
+
+Kasir dapat menghapus kategori yang sudah tidak digunakan. Sistem akan menampilkan dialog konfirmasi sebelum data dihapus.
 
 ---
 
 ## Menus
 
-![Menus](screenshots/menus.png)
+Halaman **Menus** digunakan untuk mengelola seluruh data menu restoran. Pada halaman ini, kasir dapat menambahkan menu baru, mengubah informasi menu, menghapus menu, mengunggah gambar menu, serta mencari menu berdasarkan nama.
 
-Halaman untuk mengelola data menu restoran.
+### 1. Halaman Menu
 
-Fitur:
-- Tambah menu
-- Edit menu
-- Hapus menu
-- Upload gambar
-- Pencarian menu
+![Halaman Menu](screenshots/menus1.png)
+
+Menampilkan daftar seluruh menu restoran yang telah tersimpan di dalam database beserta informasi kategori, harga, stok, dan aksi yang dapat dilakukan.
 
 ---
 
-## Transactions
+### 2. Menambahkan Menu
 
-![Transactions](screenshots/transactions.png)
+![Tambah Menu](screenshots/menus2.png)
 
-Halaman utama kasir untuk melakukan transaksi penjualan.
+Kasir dapat menambahkan menu baru dengan mengisi data seperti nama menu, kategori, harga, stok, deskripsi, dan gambar menu.
 
-Fitur:
-- Memilih menu
-- Keranjang belanja
-- Mengubah jumlah pesanan
-- Menghapus pesanan
-- Perhitungan total otomatis
-- Pembayaran
-- Kembalian
+---
+
+### 3. Form Tambah Menu
+
+![Form Tambah Menu](screenshots/menus3.png)
+
+Setelah seluruh data diisi dengan benar, kasir dapat menyimpan data menu sehingga informasi tersebut tersimpan ke dalam database PostgreSQL.
+
+---
+
+### 4. Menu Berhasil Ditambahkan
+
+![Menu Berhasil Ditambahkan](screenshots/menus4.png)
+
+Setelah proses penyimpanan berhasil, menu baru akan muncul pada daftar menu dan siap digunakan pada proses transaksi.
+
+---
+
+### 5. Menghapus Menu
+
+![Hapus Menu](screenshots/menus5.png)
+
+Kasir dapat menghapus menu yang sudah tidak digunakan. Sistem akan menampilkan konfirmasi sebelum data dihapus dari database.
+
+---
+
+### 6. Pencarian Menu
+
+![Pencarian Menu](screenshots/menus6.png)
+
+Kasir dapat mencari menu berdasarkan nama menggunakan kolom pencarian sehingga menu yang diinginkan dapat ditemukan dengan lebih cepat.
+
+---
+
+## 🛒 Transactions
+
+Halaman **Transactions** merupakan halaman utama yang digunakan kasir untuk melakukan proses transaksi penjualan. Kasir dapat memilih menu, menambahkan menu ke dalam keranjang, menghitung total pembayaran secara otomatis, melakukan proses checkout, serta menghasilkan struk pembayaran.
+
+### 1. Halaman Transaksi
+
+![Halaman Transaksi](screenshots/transactions1.png)
+
+Menampilkan daftar seluruh menu yang tersedia beserta keranjang belanja yang akan digunakan untuk melakukan transaksi penjualan.
+
+---
+
+### 2. Menambahkan Menu ke Keranjang
+
+![Tambah Menu ke Keranjang](screenshots/transactions2.png)
+
+Kasir dapat memilih menu yang diinginkan dan menambahkannya ke dalam keranjang. Sistem akan menampilkan jumlah pesanan, subtotal, dan menghitung total pembayaran secara otomatis.
+
+---
+
+### 3. Proses Checkout
+
+![Checkout](screenshots/transactions3.png)
+
+Setelah seluruh pesanan selesai dipilih, kasir dapat menggulir halaman ke bagian bawah untuk mengisi nominal pembayaran, melihat total belanja, menghitung kembalian secara otomatis, kemudian menekan tombol **Checkout** untuk menyelesaikan transaksi.
+
+---
+
+### 4. Struk Pembayaran
+
+![Struk Pembayaran](screenshots/transactions4.png)
+
+Setelah proses checkout berhasil, sistem akan menampilkan struk pembayaran yang berisi nomor transaksi, tanggal transaksi, daftar menu yang dibeli, jumlah (Qty), harga, subtotal, total pembayaran, nominal pembayaran, dan jumlah kembalian.
 
 ---
 
 ## History
 
-![History](screenshots/history.png)
+Halaman **History** digunakan untuk menampilkan seluruh riwayat transaksi yang telah dilakukan. Pada halaman ini, kasir dapat melihat daftar transaksi, melihat detail transaksi, serta menghapus riwayat transaksi yang sudah tidak diperlukan.
 
-Menampilkan seluruh riwayat transaksi yang telah dilakukan.
+### 1. Halaman History
 
-Fitur:
-- Melihat daftar transaksi
-- Detail transaksi
-- Hapus transaksi
+![Halaman History](screenshots/history1.png)
+
+Menampilkan daftar seluruh transaksi yang telah tersimpan di dalam database beserta informasi nomor transaksi, tanggal transaksi, total pembayaran, dan aksi yang dapat dilakukan.
 
 ---
 
-# 🗄️ Database
+### 2. Detail Transaksi
+
+![Detail Transaksi](screenshots/history2.png)
+
+Kasir dapat melihat detail transaksi yang dipilih. Halaman ini menampilkan informasi lengkap seperti nomor transaksi, tanggal transaksi, daftar menu yang dibeli, jumlah (Qty), harga, subtotal, total pembayaran, nominal pembayaran, dan jumlah kembalian.
+
+---
+
+### 3. Menghapus Riwayat Transaksi
+
+![Hapus Riwayat Transaksi](screenshots/history3.png)
+
+Kasir dapat menghapus data transaksi yang sudah tidak diperlukan. Sistem akan menampilkan dialog konfirmasi sebelum data transaksi dihapus dari database.
+
+---
+
+# Database
 
 ## categories
 
@@ -178,23 +272,7 @@ transactions
 
 ---
 
-# 📁 Struktur Project
-
-```
-sistem-kasir-restoran/
-│
-├── client/
-├── server/
-├── database/
-│     restoran.sql
-├── screenshots/
-├── README.md
-└── .gitignore
-```
-
----
-
-# 📡 REST API
+# REST API
 
 ## Categories
 
@@ -316,7 +394,7 @@ http://localhost:3000
 
 ---
 
-# 👨‍💻 Developer
+# Developer
 
 **Johannes Triestanto**
 
